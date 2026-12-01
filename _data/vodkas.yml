@@ -107,6 +107,7 @@
     - "2024"
     - "2025"
     - "2026"
+    - "2027"
 - vodka: Gordons
   origin: England
   v_url: false
@@ -754,12 +755,6 @@
   has_won: false
   tastings:
     - "2025"
-# - vodka: "XXXXX"
-  # origin: YYYYY
-  # v_url: VODKA_URL
-  # has_won: false
-  # tastings:
-  #   - "202X"
 - vodka: "Penn Square"
   origin: Pennsylvania
   v_url: www.thistlefinch.com/shop/penn-square-vodka
@@ -784,3 +779,33 @@
   has_won: false
   tastings:
     - "2026"
+# - vodka: "XXXXX"
+#   origin: YYYYY
+#   v_url: VODKA_URL
+#   has_won: false
+#   tastings:
+#     - "2027"
+- vodka: "Cayman Blue"
+  origin: Dominican Republic
+  v_url: false
+  has_won: false
+  tastings:
+    - "2027"
+- vodka: "Vusa"
+  origin: South Africa
+  v_url: www.vusavodka.com/
+  has_won: false
+  tastings:
+    - "2027"
+- vodka: "Mawünko"
+  origin: Chile
+  v_url: destileriaarchipielago.cl/categoria-producto/vodka/
+  has_won: false
+  tastings:
+    - "2027"
+- vodka: "Lilac"
+  origin: Argentina
+  v_url: false
+  has_won: false
+  tastings:
+    - "2027"
