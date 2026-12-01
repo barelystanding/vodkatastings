@@ -1,0 +1,1042 @@
+-
+  tasting: 1991
+  rank: 1
+  vodka: "Stolichnaya"
+  new_vodka: true
+  origin: "Russia"
+  new_origin: true
+-
+  tasting: 1991
+  rank: 1
+  vodka: "Georgi"
+  new_vodka: true
+  origin: "New Jersey"
+  new_origin: true
+-
+  tasting: 1991
+  rank: 3
+  vodka: "Gordons"
+  new_vodka: true
+  origin: "England"
+  new_origin: true
+-
+  tasting: 1991
+  rank: 4
+  vodka: "Sterling"
+  new_vodka: true
+  origin: "England"
+  new_origin: true
+-
+  tasting: 1991
+  rank: 5
+  vodka: "Absolut"
+  new_vodka: true
+  origin: "Sweden"
+  new_origin: true
+-
+  tasting: 1992
+  rank: 1
+  vodka: "Finlandia"
+  new_vodka: true
+  origin: "Finland"
+  new_origin: true
+-
+  tasting: 1992
+  rank: 1
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 1992
+  rank: 3
+  vodka: "Smirnoff"
+  new_vodka: true
+  origin: "Connecticut"
+  new_origin: true
+-
+  tasting: 1992
+  rank: 4
+  vodka: "Icy"
+  new_vodka: true
+  origin: "Iceland"
+  new_origin: true
+-
+  tasting: 1992
+  rank: 5
+  vodka: "Wybarowa"
+  new_vodka: true
+  origin: "Poland"
+  new_origin: true
+-
+  tasting: 1993
+  rank: 1
+  vodka: "Olifant"
+  new_vodka: true
+  origin: "Netherlands"
+  new_origin: true
+-
+  tasting: 1993
+  rank: 2
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 1993
+  rank: 3
+  vodka: "Suntory"
+  new_vodka: true
+  origin: "Japan"
+  new_origin: true
+-
+  tasting: 1993
+  rank: 4
+  vodka: "Wolfschmidt"
+  new_vodka: true
+  origin: "Kentucky"
+  new_origin: true
+-
+  tasting: 1993
+  rank: 5
+  vodka: "Tarkhuna"
+  new_vodka: true
+  origin: "Georgia CIS"
+  new_origin: true
+-
+  tasting: 1994
+  rank: 1
+  vodka: "Olifant"
+  origin: "Netherlands"
+-
+  tasting: 1994
+  rank: 2
+  vodka: "Stolichnaya"
+  origin: "Russia"
+-
+  tasting: 1994
+  rank: 2
+  vodka: "Finlandia"
+  origin: "Finland"
+-
+  tasting: 1994
+  rank: 4
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 1994
+  rank: 5
+  vodka: "Popov"
+  new_vodka: true
+  origin: "Connecticut"
+-
+  tasting: 1995
+  rank: 1
+  vodka: "Olifant"
+  origin: "Netherlands"
+-
+  tasting: 1995
+  rank: 2
+  vodka: "Skyy"
+  new_vodka: true
+  origin: "California"
+  new_origin: true
+-
+  tasting: 1995
+  rank: 3
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 1995
+  rank: 4
+  vodka: "Ketel One"
+  new_vodka: true
+  origin: "Netherlands"
+-
+  tasting: 1995
+  rank: 5
+  vodka: "Luksusowa"
+  new_vodka: true
+  origin: "Poland"
+-
+  tasting: 1996
+  rank: 1
+  vodka: "Denaka"
+  new_vodka: true
+  origin: "Denmark"
+  new_origin: true
+-
+  tasting: 1996
+  rank: 2
+  vodka: "Kord"
+  new_vodka: true
+  origin: "Czechia"
+  new_origin: true
+-
+  tasting: 1996
+  rank: 3
+  vodka: "Royalty"
+  new_vodka: true
+  origin: "England"
+-
+  tasting: 1996
+  rank: 4
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 1996
+  rank: 5
+  vodka: "Volganaya"
+  new_vodka: true
+  origin: "Estonia"
+  new_origin: true
+-
+  tasting: 1997
+  rank: 1
+  vodka: "Zelta"
+  new_vodka: true
+  origin: "Latvia"
+  new_origin: true
+-
+  tasting: 1997
+  rank: 2
+  vodka: "Belvedere"
+  new_vodka: true
+  origin: "Poland"
+-
+  tasting: 1997
+  rank: 3
+  vodka: "Virgin"
+  new_vodka: true
+  origin: "England"
+-
+  tasting: 1997
+  rank: 4
+  vodka: "Barton"
+  new_vodka: true
+  origin: "Kentucky"
+-
+  tasting: 1997
+  rank: 5
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 1998
+  rank: 1
+  vodka: "Chopin"
+  new_vodka: true
+  origin: "Poland"
+-
+  tasting: 1998
+  rank: 2
+  vodka: "Rain"
+  new_vodka: true
+  origin: "Kentucky"
+-
+  tasting: 1998
+  rank: 3
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 1998
+  rank: 4
+  vodka: "Grey Goose"
+  new_vodka: true
+  origin: "France"
+  new_origin: true
+-
+  tasting: 1998
+  rank: 5
+  vodka: "Priviet"
+  new_vodka: true
+  origin: "Russia"
+-
+  tasting: 1999
+  rank: 1
+  vodka: "Kedem"
+  new_vodka: true
+  origin: "Jamaica"
+  new_origin: true
+-
+  tasting: 1999
+  rank: 2
+  vodka: "Cristall"
+  new_vodka: true
+  origin: "Russia"
+-
+  tasting: 1999
+  rank: 3
+  vodka: "Dvorak"
+  new_vodka: true
+  origin: "Czechia"
+-
+  tasting: 1999
+  rank: 4
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 1999
+  rank: 5
+  vodka: "Sundsvall"
+  new_vodka: true
+  origin: "Sweden"
+-
+  tasting: 2000
+  rank: 1
+  vodka: "Mor"
+  new_vodka: true
+  origin: "Estonia"
+  new_origin: true
+-
+  tasting: 2000
+  rank: 2
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 2000
+  rank: 3
+  vodka: "Chopin"
+  origin: "Poland"
+-
+  tasting: 2000
+  rank: 4
+  vodka: "Olifant"
+  origin: "Netherlands"
+-
+  tasting: 2000
+  rank: 5
+  vodka: "Kedem"
+  origin: "Jamaica"
+-
+  tasting: 2001
+  rank: 1
+  vodka: "Mezzaluna"
+  new_vodka: true
+  origin: "Italy"
+  new_origin: true
+-
+  tasting: 2001
+  rank: 2
+  vodka: "Boru"
+  new_vodka: true
+  origin: "Ireland"
+  new_origin: true
+-
+  tasting: 2001
+  rank: 3
+  vodka: "Vincent"
+  new_vodka: true
+  origin: "Netherlands"
+-
+  tasting: 2001
+  rank: 4
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 2001
+  rank: 5
+  vodka: "Three Olives"
+  new_vodka: true
+  origin: "England"
+-
+  tasting: 2002
+  rank: 1
+  vodka: "Christiania"
+  new_vodka: true
+  origin: "Norway"
+-
+  tasting: 2002
+  rank: 2
+  vodka: "Siberian Tiger Blood"
+  new_vodka: true
+  origin: "Hungary"
+  new_origin: true
+-
+  tasting: 2002
+  rank: 3
+  vodka: "Tito"
+  new_vodka: true
+  origin: "Texas"
+  new_origin: true
+-
+  tasting: 2002
+  rank: 4
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 2002
+  rank: 5
+  vodka: "Nemiroff"
+  new_vodka: true
+  origin: "Ukraine"
+  new_origin: true
+-
+  tasting: 2003
+  rank: 1
+  vodka: "Vodka Monopolowa"
+  new_vodka: true
+  origin: "Austria"
+  new_origin: true
+-
+  tasting: 2003
+  rank: 2
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 2003
+  rank: 3
+  vodka: "Vox"
+  new_vodka: true
+  origin: "Netherlands"
+-
+  tasting: 2003
+  rank: 4
+  vodka: "Crater Lake"
+  new_vodka: true
+  origin: "Oregon"
+  new_origin: true
+-
+  tasting: 2003
+  rank: 5
+  vodka: "Turi"
+  new_vodka: true
+  origin: "Estonia"
+-
+  tasting: 2004
+  rank: 1
+  vodka: "Peconika"
+  new_vodka: true
+  origin: "New York"
+  new_origin: true
+-
+  tasting: 2004
+  rank: 2
+  vodka: "Danzka"
+  new_vodka: true
+  origin: "Denmark"
+-
+  tasting: 2004
+  rank: 3
+  vodka: "Apollo White Nights"
+  new_vodka: true
+  origin: "Belgium"
+  new_origin: true
+-
+  tasting: 2004
+  rank: 4
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 2004
+  rank: 5
+  vodka: "Orloff"
+  new_vodka: true
+  origin: "Brazil"
+  new_origin: true
+-
+  tasting: 2005
+  rank: 1
+  vodka: "Effen"
+  new_vodka: true
+  origin: "Netherlands"
+-
+  tasting: 2005
+  rank: 2
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 2005
+  rank: 3
+  vodka: "Vikingfjord"
+  new_vodka: true
+  origin: "Norway"
+-
+  tasting: 2005
+  rank: 4
+  vodka: "Flagship"
+  new_vodka: true
+  origin: "Russia"
+-
+  tasting: 2005
+  rank: 5
+  vodka: "Svedka"
+  new_vodka: true
+  origin: "Sweden"
+-
+  tasting: 2006
+  rank: 1
+  vodka: "Roberto Cavalli"
+  new_vodka: true
+  origin: "Italy"
+-
+  tasting: 2006
+  rank: 2
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 2006
+  rank: 3
+  vodka: "Vertical"
+  new_vodka: true
+  origin: "France"
+-
+  tasting: 2006
+  rank: 4
+  vodka: "Cold River"
+  new_vodka: true
+  origin: "Maine"
+  new_origin: true
+-
+  tasting: 2006
+  rank: 5
+  vodka: "42 Below"
+  new_vodka: true
+  origin: "New Zealand"
+  new_origin: true
+-
+  tasting: 2007
+  rank: 1
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 2007
+  rank: 2
+  vodka: "Beloe Zoloto"
+  new_vodka: true
+  origin: "Russia"
+-
+  tasting: 2007
+  rank: 3
+  vodka: "Reyka"
+  new_vodka: true
+  origin: "Iceland"
+-
+  tasting: 2007
+  rank: 4
+  vodka: "Snow Queen"
+  new_vodka: true
+  origin: "Kazakhstan"
+  new_origin: true
+-
+  tasting: 2007
+  rank: 5
+  vodka: "Keglevich"
+  new_vodka: true
+  origin: "Italy"
+-
+  tasting: 2008
+  rank: 1
+  vodka: "Olifant"
+  origin: "Netherlands"
+-
+  tasting: 2008
+  rank: 2
+  vodka: "Effen"
+  origin: "Netherlands"
+-
+  tasting: 2008
+  rank: 3
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 2008
+  rank: 4
+  vodka: "Christiania"
+  origin: "Norway"
+-
+  tasting: 2008
+  rank: 5
+  vodka: "Roberto Cavalli"
+  origin: "Italy"
+-
+  tasting: 2009
+  rank: 1
+  vodka: "Zyr"
+  new_vodka: true
+  origin: "Russia"
+-
+  tasting: 2009
+  rank: 2
+  vodka: "Prairie"
+  new_vodka: true
+  origin: "Minnesota"
+  new_origin: true
+-
+  tasting: 2009
+  rank: 3
+  vodka: "Kissui"
+  new_vodka: true
+  origin: "Japan"
+-
+  tasting: 2009
+  rank: 4
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 2009
+  rank: 5
+  vodka: "Xellent"
+  new_vodka: true
+  origin: "Switzerland"
+  new_origin: true
+-
+  tasting: 2010
+  rank: 1
+  vodka: "Ciroc"
+  new_vodka: true
+  origin: "France"
+-
+  tasting: 2010
+  rank: 2
+  vodka: "Puriste"
+  new_vodka: true
+  origin: "Austria"
+  new_origin: true
+-
+  tasting: 2010
+  rank: 3
+  vodka: "Ultimat"
+  new_vodka: true
+  origin: "Poland"
+-
+  tasting: 2010
+  rank: 4
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 2010
+  rank: 5
+  vodka: "3"
+  new_vodka: true
+  origin: "Florida"
+  new_origin: true
+-
+  tasting: 2011
+  rank: 1
+  vodka: "Exclusiv"
+  new_vodka: true
+  origin: "Moldova"
+  new_origin: true
+-
+  tasting: 2011
+  rank: 2
+  vodka: "Snow Leopard"
+  new_vodka: true
+  origin: "Poland"
+-
+  tasting: 2011
+  rank: 3
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 2011
+  rank: 4
+  vodka: "Double Cross"
+  new_vodka: true
+  origin: "Slovenia"
+  new_origin: true
+-
+  tasting: 2011
+  rank: 5
+  vodka: "Akvinta"
+  new_vodka: true
+  origin: "Croatia"
+  new_origin: true
+-
+  tasting: 2012
+  rank: 1
+  vodka: "P3"
+  new_vodka: true
+  origin: "New York"
+-
+  tasting: 2012
+  rank: 2
+  vodka: "Crystal Head"
+  new_vodka: true
+  origin: "Canada"
+  new_origin: true
+-
+  tasting: 2012
+  rank: 3
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 2012
+  rank: 4
+  vodka: "Chase"
+  new_vodka: true
+  origin: "England"
+-
+  tasting: 2012
+  rank: 5
+  vodka: "Sloop Betty"
+  new_vodka: true
+  origin: "Maryland"
+  new_origin: true
+-
+  tasting: 2013
+  rank: 1
+  vodka: "Brooklyn Republic"
+  new_vodka: true
+  origin: "Brooklyn"
+  new_origin: true
+-
+  tasting: 2013
+  rank: 2
+  vodka: "Votka 1967"
+  new_vodka: true
+  origin: "Turkey"
+  new_origin: true
+-
+  tasting: 2013
+  rank: 3
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 2013
+  rank: 4
+  vodka: "Studer Swiss Classic"
+  new_vodka: true
+  origin: "Switzerland"
+-
+  tasting: 2013
+  rank: 5
+  vodka: "Spirit of the Raven"
+  new_vodka: true
+  origin: "Bhutan"
+  new_origin: true
+-
+  tasting: 2014
+  rank: 1
+  vodka: "Elduris"
+  new_vodka: true
+  origin: "Iceland"
+-
+  tasting: 2014
+  rank: 2
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 2014
+  rank: 3
+  vodka: "Bootlegger 21"
+  new_vodka: true
+  origin: "New York"
+-
+  tasting: 2014
+  rank: 4
+  vodka: "Barr Hill"
+  new_vodka: true
+  origin: "Vermont"
+  new_origin: true
+-
+  tasting: 2014
+  rank: 5
+  vodka: "Polar Ice"
+  new_vodka: true
+  origin: "Canada"
+-
+  tasting: 2015
+  rank: 1
+  vodka: "Absolut"
+  origin: "Sweden"
+-
+  tasting: 2015
+  rank: 2
+  vodka: "Sterling"
+  origin: "England"
+-
+  tasting: 2015
+  rank: 3
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 2015
+  rank: 3
+  vodka: "Stolichnaya"
+  origin: "Russia"
+-
+  tasting: 2015
+  rank: 5
+  vodka: "Gordons"
+  origin: "England"
+-
+  tasting: 2016
+  rank: 1
+  vodka: "Fair"
+  new_vodka: true
+  origin: "France"
+-
+  tasting: 2016
+  rank: 2
+  vodka: "Quartz"
+  new_vodka: true
+  origin: "Canada"
+-
+  tasting: 2016
+  rank: 3
+  vodka: "DryFly"
+  new_vodka: true
+  origin: "Washington"
+  new_origin: true
+-
+  tasting: 2016
+  rank: 4
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 2016
+  rank: 5
+  vodka: "U'Luvka"
+  new_vodka: true
+  origin: "Poland"
+-
+  tasting: 2017
+  rank: 1
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 2017
+  rank: 2
+  vodka: "Elit Ushuaïa"
+  new_vodka: true
+  origin: "Latvia"
+-
+  tasting: 2017
+  rank: 3
+  vodka: "PAU Maui"
+  new_vodka: true
+  origin: "Hawai'i"
+  new_origin: true
+-
+  tasting: 2017
+  rank: 4
+  vodka: "Blat"
+  new_vodka: true
+  origin: "Spain"
+  new_origin: true
+-
+  tasting: 2017
+  rank: 5
+  vodka: "Mansfeld"
+  new_vodka: true
+  origin: "Luxembourg"
+  new_origin: true
+-
+  tasting: 2018
+  rank: 1
+  vodka: "Ohanyan"
+  new_vodka: true
+  origin: "Armenia"
+  new_origin: true
+-
+  tasting: 2018
+  rank: 2
+  vodka: "Georgi"
+  origin: "New Jersey"
+-
+  tasting: 2018
+  rank: 3
+  vodka: "St. Augustine"
+  new_vodka: true
+  origin: "Florida"
+-
+  tasting: 2018
+  rank: 4
+  vodka: "Kalak"
+  new_vodka: true
+  origin: "Ireland"
+-
+  tasting: 2018
+  rank: 5
+  vodka: "Xan Crystal"
+  new_vodka: true
+  origin: "Azerbaijan"
+  new_origin: true
+-
+  tasting: 2019
+  rank: 1
+  vodka: "Barvok"
+  new_vodka: true
+  origin: "Jordan"
+  new_origin: true
+-
+  tasting: 2019
+  rank: 2
+  vodka: "Unique"
+  new_vodka: true
+  origin: "Lithuania"
+  new_origin: true
+-
+  tasting: 2019
+  rank: 3
+  vodka: "Artemis"
+  new_vodka: true
+  origin: "Israel"
+  new_origin: true
+-
+  tasting: 2019
+  rank: 4
+  vodka: "Georgi"
+  origin: "Maryland"
+-
+  tasting: 2019
+  rank: 5
+  vodka: "Twenty2"
+  new_vodka: true
+  origin: "Maine"
+  new_origin: true
+-
+  tasting: 2020
+  rank: 1
+  vodka: "Eldvatn"
+  new_vodka: true
+  origin: "Faroe Islands"
+  new_origin: true
+-
+  tasting: 2020
+  rank: 2
+  vodka: "Georgi"
+  origin: "Maryland"
+-
+  tasting: 2020
+  rank: 3
+  vodka: "Medea"
+  new_vodka: true
+  origin: "Netherlands"
+-
+  tasting: 2020
+  rank: 4
+  vodka: "1857"
+  new_vodka: true
+  origin: "New York"
+-
+  tasting: 2020
+  rank: 5
+  vodka: "Pride"
+  new_vodka: true
+  origin: "Indiana"
+  new_origin: true
+-
+  tasting: 2023
+  rank: 1
+  vodka: "Straw Boys"
+  new_vodka: true
+  origin: "Ireland"
+  new_origin: true
+-
+  tasting: 2023
+  rank: 2
+  vodka: "Sash &amp; Fitz"
+  new_vodka: true
+  origin: "Germany"
+  new_origin: true
+-
+  tasting: 2023
+  rank: 3
+  vodka: "Georgi"
+  origin: "Maryland"
+-
+  tasting: 2023
+  rank: 4
+  vodka: "Tom of Finland"
+  new_vodka: true
+  origin: "Finland"
+-
+  tasting: 2023
+  rank: 5
+  vodka: "Death's Door"
+  new_vodka: true
+  origin: "Wisconsin"
+  new_origin: true
+-
+  tasting: 2024
+  rank: 1
+  vodka: "Angel Fire"
+  new_vodka: true
+  origin: "New Mexico"
+  new_origin: true
+-
+  tasting: 2024
+  rank: 2
+  vodka: "Fujimi"
+  new_vodka: true
+  origin: "Japan"
+-
+  tasting: 2024
+  rank: 3
+  vodka: "SIF"
+  new_vodka: true
+  origin: "Iceland"
+-
+  tasting: 2024
+  rank: 4
+  vodka: "Georgi"
+  origin: "Maryland"
+-
+  tasting: 2024
+  rank: 5
+  vodka: "CapRock"
+  new_vodka: true
+  origin: "Colorado"
+  new_origin: true
+-
+  tasting: 2025
+  rank: 1
+  vodka: "Rolling Still"
+  new_vodka: true
+  origin: "New Mexico"
+-
+  tasting: 2025
+  rank: 2
+  vodka: "Verità"
+  new_vodka: true
+  origin: "Italy"
+-
+  tasting: 2025
+  rank: 3
+  vodka: "Meili"
+  new_vodka: true
+  origin: "Montana"
+  new_origin: true
+-
+  tasting: 2025
+  rank: 4
+  vodka: "Georgi"
+  origin: "Maryland"
+-
+  tasting: 2025
+  rank: 5
+  vodka: "44º North"
+  new_vodka: true
+  origin: "Idaho"
+  new_origin: true
+-
+  tasting: 2026
+  rank: 1
+  vodka: "Oso Negro"
+  new_vodka: true
+  origin: "Mexico"
+  new_origin: true
+-
+  tasting: 2026
+  rank: 2
+  vodka: "Vodka Hanoi"
+  new_vodka: true
+  origin: "Vietnam"
+  new_origin: true
+-
+  tasting: 2026
+  rank: 3
+  vodka: "Georgi"
+  origin: "Maryland"
+-
+  tasting: 2026
+  rank: 4
+  vodka: Penn Square"
+  new_vodka: true
+  origin: "Pennsylvania"
+  new_origin: true
+-
+  tasting: 2026
+  rank: 5
+  vodka: "Kari"
+  new_vodka: true
+  origin: "Rwanda"
+  new_origin: true

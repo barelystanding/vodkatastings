@@ -1,0 +1,47 @@
+{% assign origins = site.data.origins | where: "origin", page.title %}
+
+<!-- origin: "France"
+tastings:
+  - 1998
+  - 2006
+  - 2010*
+  - 2016
+has_won: 1
+flag_name: "France.png" -->
+
+<!-- get origin stars and flag from origins.yml -->
+{% for origin in origins %}
+  <h1>{{ page.title }}
+    {% if origin.has_won %}
+    <span class="fa fa-star checked"></span>
+    {% endif %}
+  </h1>
+  <!-- flag here -->
+  <div><img class="flag-display" src = "/assets/flags/{{ origin.flag_name }}"></div>
+{% endfor %}
+<br />
+<!-- get tastings for origin from rankings.yml -->
+{% assign origin_tastings = site.data.rankings | where: "origin", page.title %}
+<p class="table-title">{{ page.title }} was represented in {{ origin_tastings | size }} Vodka Tasting(s) </p>
+  <table>
+    <tr><th style="width: 10%">Year</th><th style="width: 50%">Tasting</th><th>Vodka</th><th>Rank</th></tr>
+  {% for tasting in origin_tastings %}
+    <tr>
+      <td>
+        {{ tasting.tasting }}
+        {% if tasting.rank == 1 %}
+          <span class="fa fa-star checked"></span>
+        {% endif %}
+      </td>
+      <!-- get tasting info -->
+      {% assign this_tastings = site.data.tastings | where: "tasting", tasting.tasting %}
+      {% for this_tasting in this_tastings %}
+      <td><a href="/tastings/{{ tasting.tasting }}.html">{{ this_tasting.roman_num }}: {{ this_tasting.theme }}</a></td>
+      {% endfor %}
+      <td><a href="/vodkas/{{ tasting.vodka | slugify }}.html">{{ tasting.vodka }}</a></td>
+      <td>{{ tasting.rank }}</td>
+    </tr>
+  {% endfor %}
+  </table>
+
+  <p><small><em><a href="/the_origins/">Return to Vodka Origins</a> or to <a href="/the_tastings/">The Tastings</a></em></small></p>

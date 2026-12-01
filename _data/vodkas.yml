@@ -1,0 +1,786 @@
+- vodka: Absolut
+  origin: Sweden
+  v_url: www.absolutvodka.com
+  has_won: 1
+  tastings:
+    - "1991*"
+    - "2015"
+- vodka: Barton
+  origin: Kentucky
+  v_url: www.sazerac.com
+  has_won: false
+  tastings:
+    - "1997"
+- vodka: Belvedere
+  origin: Poland
+  v_url: www.belvederevodka.com
+  has_won: false
+  tastings:
+    - "1997"
+- vodka: Boru
+  origin: Ireland
+  v_url: www.boru.com
+  has_won: false
+  tastings:
+    - "2001"
+- vodka: Chopin
+  origin: Poland
+  v_url: www.chopinvodka.com
+  has_won: 1
+  tastings:
+    - "1998*"
+    - "2000"
+- vodka: Christiania
+  origin: Norway
+  v_url: www.christianiavodka.com
+  has_won: 1
+  tastings:
+    - "2002*"
+    - "2008"
+- vodka: "Crater Lake"
+  origin: Oregon
+  v_url: www.bendistillery.com
+  has_won: false
+  tastings:
+    - "2003"
+- vodka: Cristall
+  origin: Russia
+  v_url: www.cristall.com
+  has_won: false
+  tastings:
+    - "1999"
+- vodka: Denaka
+  origin: Denmark
+  v_url: www.sazerac.com
+  has_won: 1
+  tastings:
+    - "1996*"
+- vodka: Dvorak
+  origin: Czechia
+  v_url: false
+  has_won: false
+  tastings:
+    - "1999"
+- vodka: Finlandia
+  origin: Finland
+  v_url: www.finlandia-vodka.com
+  has_won: 1
+  tastings:
+    - "1992*"
+    - "1994"
+- vodka: Georgi
+  origin: New Jersey
+  v_url: https://burkedist.com/index.php/all-products/wine-spirits/georgi
+  has_won: 4
+  tastings:
+    - "1991*"
+    - "1992*"
+    - "1993"
+    - "1994"
+    - "1995"
+    - "1996"
+    - "1997"
+    - "1998"
+    - "1999"
+    - "2000"
+    - "2001"
+    - "2002"
+    - "2003"
+    - "2004"
+    - "2005"
+    - "2006"
+    - "2007*"
+    - "2008"
+    - "2009"
+    - "2010"
+    - "2011"
+    - "2012"
+    - "2013"
+    - "2014"
+    - "2015"
+    - "2016"
+    - "2017*"
+    - "2018"
+    - "2019"
+    - "2020"
+    - "2023"
+    - "2024"
+    - "2025"
+    - "2026"
+- vodka: Gordons
+  origin: England
+  v_url: false
+  has_won: false
+  tastings:
+    - "1991"
+    - "2015"
+- vodka: "Grey Goose"
+  origin: France
+  v_url: www.greygoosevodka.com
+  has_won: false
+  tastings:
+    - "1998"
+- vodka: Icy
+  origin: Iceland
+  v_url: false
+  has_won: false
+  tastings:
+    - "1992"
+- vodka: Kedem
+  origin: Jamaica
+  v_url: false
+  has_won: 1
+  tastings:
+    - "1999*"
+    - "2000"
+- vodka: "Ketel One"
+  origin: Netherlands
+  v_url: www.ketelone.com
+  has_won: false
+  tastings:
+    - "1995"
+- vodka: Kord
+  origin: Czechia
+  v_url: false
+  has_won: false
+  tastings:
+    - "1996"
+- vodka: Luksusowa
+  origin: Poland
+  v_url: www.luksusowavodka.com
+  has_won: false
+  tastings:
+    - "1995"
+- vodka: Mezzaluna
+  origin: Italy
+  v_url: false
+  has_won: 1
+  tastings:
+    - "2001*"
+- vodka: Mor
+  origin: Estonia
+  v_url: www.morvodka.com
+  has_won: 1
+  tastings:
+    - "2000*"
+- vodka: Nemiroff
+  origin: Ukraine
+  v_url: nemiroff.vodka
+  has_won: false
+  tastings:
+    - "2002"
+- vodka: Olifant
+  origin: Netherlands
+  v_url: false
+  has_won: 3
+  tastings:
+    - "1993*"
+    - "1994*"
+    - "1995*"
+    - "2000"
+    - "2008"
+- vodka: Popov
+  origin: Connecticut
+  v_url: false
+  has_won: false
+  tastings:
+    - "1994"
+- vodka: Priviet
+  origin: Russia
+  v_url: false
+  has_won: false
+  tastings:
+    - "1998"
+- vodka: Rain
+  origin: Kentucky
+  v_url: false
+  has_won: false
+  tastings:
+    - "1998"
+- vodka: Royalty
+  origin: England
+  v_url: false
+  has_won: false
+  tastings:
+    - "1996"
+- vodka: "Siberian Tiger Blood"
+  origin: Hungary
+  v_url: false
+  has_won: false
+  tastings:
+    - "2002"
+- vodka: Skyy
+  origin: California
+  v_url: www.skyy.com
+  has_won: false
+  tastings:
+    - "1995"
+- vodka: Smirnoff
+  origin: Connecticut
+  v_url: www.smirnoff.com
+  has_won: false
+  tastings:
+    - "1992"
+- vodka: Sterling
+  origin: England
+  v_url: false
+  has_won: false
+  tastings:
+  - 1991
+  - 2015
+- vodka: Stolichnaya
+  origin: Russia
+  v_url: www.stoli.com
+  has_won: 1
+  tastings:
+    - "1991*"
+    - "1994"
+    - "2015"
+- vodka: Sundsvall
+  origin: Sweden
+  v_url: false
+  has_won: false
+  tastings:
+    - "1999"
+- vodka: Suntory
+  origin: Japan
+  v_url: false
+  has_won: false
+  tastings:
+    - "1993"
+- vodka: Tarkhuna
+  origin: Georgia CIS
+  v_url: false
+  has_won: false
+  tastings:
+    - "1993"
+- vodka: "Three Olives"
+  origin: England
+  v_url: www.threeolives.com
+  has_won: false
+  tastings:
+    - "2001"
+- vodka: Tito
+  origin: Texas
+  v_url: www.titosvodka.com
+  has_won: false
+  tastings:
+    - "2002"
+- vodka: Turi
+  origin: Estonia
+  v_url: www.turivodka.com
+  has_won: false
+  tastings:
+    - "2003"
+- vodka: Vincent
+  origin: Netherlands
+  v_url: false
+  has_won: false
+  tastings:
+    - "2001"
+- vodka: Virgin
+  origin: England
+  v_url: en.wikipedia.org/wiki/Virgin_Vodka
+  has_won: false
+  tastings:
+    - "1997"
+- vodka: "Vodka Monopolowa"
+  origin: Austria
+  v_url: false
+  has_won: 1
+  tastings:
+    - "2003*"
+- vodka: Volganaya
+  origin: Estonia
+  v_url: false
+  has_won: false
+  tastings:
+    - "1996"
+- vodka: Vox
+  origin: Netherlands
+  v_url: false
+  has_won: false
+  tastings:
+    - "2003"
+- vodka: Wolfschmidt
+  origin: Kentucky
+  v_url: false
+  has_won: false
+  tastings:
+    - "1993"
+- vodka: Wybarowa
+  origin: Poland
+  v_url: false
+  has_won: false
+  tastings:
+    - "1992"
+- vodka: Zelta
+  origin: Latvia
+  v_url: false
+  has_won: 1
+  tastings:
+    - "1997*"
+- vodka: "Apollo White Nights"
+  origin: Belgium
+  v_url: false
+  has_won: false
+  tastings:
+    - "2004"
+- vodka: Danzka
+  origin: Denmark
+  v_url: danzka.com
+  has_won: false
+  tastings:
+    - "2004"
+- vodka: Orloff
+  origin: Brazil
+  v_url: false
+  has_won: false
+  tastings:
+    - "2004"
+- vodka: Peconika
+  origin: New York
+  v_url: false
+  has_won: 1
+  tastings:
+    - "2004*"
+- vodka: Vikingfjord
+  origin: Norway
+  v_url: vikingfjord.com
+  has_won: false
+  tastings:
+    - "2005"
+- vodka: Effen
+  origin: Netherlands
+  v_url: www.effenvodka.com
+  has_won: 1
+  tastings:
+    - "2005*"
+    - "2008"
+- vodka: Flagship
+  origin: Russia
+  v_url: claytondistillery.com
+  has_won: false
+  tastings:
+    - "2005"
+- vodka: Svedka
+  origin: Sweden
+  v_url: www.svedka.com
+  has_won: false
+  tastings:
+    - "2005"
+- vodka: "42 Below"
+  origin: New Zealand
+  v_url: www.42below.com
+  has_won: false
+  tastings:
+    - "2006"
+- vodka: Vertical
+  origin: France
+  v_url: false
+  has_won: false
+  tastings:
+    - "2006"
+- vodka: "Cold River"
+  origin: Maine
+  v_url: www.coldrivervodka.com
+  has_won: false
+  tastings:
+    - "2006"
+- vodka: "Roberto Cavalli"
+  origin: Italy
+  v_url: www.robertocavallivodka.com
+  has_won: 1
+  tastings:
+    - "2006*"
+    - "2008"
+- vodka: Reyka
+  origin: Iceland
+  v_url: www.reyka.com
+  has_won: false
+  tastings:
+    - "2007"
+- vodka: Keglevich
+  origin: Italy
+  v_url: www.stock-spa.it/en/brands/keglevich
+  has_won: false
+  tastings:
+    - "2007"
+- vodka: Beloe Zoloto
+  origin: Russia
+  v_url: en.beloezoloto.ru
+  has_won: false
+  tastings:
+    - "2007"
+- vodka: "Snow Queen"
+  origin: Kazakhstan
+  v_url: www.snowqueenvodka.com
+  has_won: false
+  tastings:
+    - "2007"
+- vodka: Zyr
+  origin: Russia
+  v_url: www.zyrvodka.com
+  has_won: 1
+  tastings:
+    - "2009*"
+- vodka: Prairie
+  origin: Minnesota
+  v_url: www.prairievodka.com
+  has_won: false
+  tastings:
+    - "2009"
+- vodka: Kissui
+  origin: Japan
+  v_url: www.kissuivodka.com
+  has_won: false
+  tastings:
+    - "2009"
+- vodka: Xellent
+  origin: Switzerland
+  v_url: www.xellent.ch
+  has_won: false
+  tastings:
+    - "2009"
+- vodka: Ciroc
+  origin: France
+  v_url: www.ciroc.com
+  has_won: 1
+  tastings:
+    - "2010*"
+- vodka: Ultimat
+  origin: Poland
+  v_url: ultimatvodka.com
+  has_won: false
+  tastings:
+    - "2010"
+- vodka: Puriste
+  origin: Austria
+  v_url: www.puriste.com
+  has_won: false
+  tastings:
+    - "2010"
+- vodka: "3"
+  origin: Florida
+  v_url: www.3vodka.com
+  has_won: false
+  tastings:
+    - "2010"
+- vodka: "Snow Leopard"
+  origin: Poland
+  v_url: www.snowleopardvodka.co.uk
+  has_won: false
+  tastings:
+    - "2011"
+- vodka: Exclusiv
+  origin: Moldova
+  v_url: www.exclusiv-vodka.com
+  has_won: 1
+  tastings:
+    - "2011*"
+- vodka: "Double Cross"
+  origin: Slovenia
+  v_url: doublecrossvodka.com
+  has_won: false
+  tastings:
+    - "2011"
+- vodka: Akvinta
+  origin: Croatia
+  v_url: www.akvinta.com
+  has_won: false
+  tastings:
+    - "2011"
+- vodka: Chase
+  origin: England
+  v_url: www.chasedistillery.co.uk
+  has_won: false
+  tastings:
+    - "2012"
+- vodka: P3
+  origin: New York
+  v_url: www.lakeplacidspirits.com
+  has_won: 1
+  tastings:
+    - "2012*"
+- vodka: "Sloop Betty"
+  origin: Maryland
+  v_url: sloopbetty.com
+  has_won: false
+  tastings:
+    - "2012"
+- vodka: "Crystal Head"
+  origin: Canada
+  v_url: crystalheadvodka.com
+  has_won: false
+  tastings:
+    - "2012"
+- vodka: Studer Swiss Classic
+  origin: Switzerland
+  v_url: distillery.ch
+  has_won: false
+  tastings:
+    - "2013"
+- vodka: "Spirit of the Raven"
+  origin: Bhutan
+  v_url: false
+  has_won: false
+  tastings:
+    - "2013"
+- vodka: "Votka 1967"
+  origin: Turkey
+  v_url: antalyaalcohol.com/votka1967.html
+  has_won: false
+  tastings:
+    - "2013"
+- vodka: "Brooklyn Republic"
+  origin: Brooklyn
+  v_url: www.brooklynrepublicvodka.com
+  has_won: 1
+  tastings:
+    - "2013*"
+- vodka: "Polar Ice"
+  origin: Canada
+  v_url: polarice.ca
+  has_won: false
+  tastings:
+    - "2014"
+- vodka: Elduris
+  origin: Iceland
+  v_url: false
+  has_won: 1
+  tastings:
+    - "2014*"
+- vodka: "Barr Hill"
+  origin: Vermont
+  v_url: https://www.barrhill.com/products/barr-hill-vodka
+  has_won: false
+  tastings:
+    - "2014"
+- vodka: "Bootlegger 21"
+  origin: New York
+  v_url: www.prohibitiondistillery.com
+  has_won: false
+  tastings:
+    - "2014"
+- vodka: Quartz
+  origin: Canada
+  v_url: quartzvodka.ca
+  has_won: false
+  tastings:
+    - "2016"
+- vodka: Fair
+  origin: France
+  v_url: www.fairspirits.com
+  has_won: 1
+  tastings:
+    - "2016*"
+- vodka: DryFly
+  origin: Washington
+  v_url: www.dryflydistilling.com
+  has_won: false
+  tastings:
+    - "2016"
+- vodka: "U'Luvka"
+  origin: Poland
+  v_url: www.uluvka.com
+  has_won: false
+  tastings:
+    - "2016"
+- vodka: "Elit Ushuaïa"
+  origin: Latvia
+  v_url: elitvodka.com
+  has_won: false
+  tastings:
+    - "2017"
+- vodka: "PAU Maui"
+  origin: "Hawai'i"
+  v_url: www.paumaui.com
+  has_won: false
+  tastings:
+    - "2017"
+- vodka: Mansfeld
+  origin: Luxembourg
+  v_url: www.mansfeld-distillery.com
+  has_won: false
+  tastings:
+    - "2017"
+- vodka: Blat
+  origin: Spain
+  v_url: www.blatvodka.com
+  has_won: false
+  tastings:
+    - "2017"
+- vodka: Kalak
+  origin: Ireland
+  v_url: kalakvodka.com
+  has_won: false
+  tastings:
+    - "2018"
+- vodka: Ohanyan
+  origin: Armenia
+  v_url: www.artsakh-brandy.am/en/products/5/65
+  has_won: 1
+  tastings:
+    - "2018*"
+- vodka: "St Augustine"
+  origin: Florida
+  v_url: staugustinedistillery.com/spirits/
+  has_won: false
+  tastings:
+    - "2018"
+- vodka: "Xan Crystal"
+  origin: Azerbaijan
+  v_url: en.wikipedia.org/wiki/Xan_(vodka)
+  has_won: false
+  tastings:
+    - "2018"
+- vodka: Artemis
+  origin: Israel
+  v_url: false
+  has_won: false
+  tastings:
+    - "2019"
+- vodka: Barvok
+  origin: Jordan
+  v_url: false
+  has_won: 1
+  tastings: 
+    - "2019*"
+- vodka: Twenty2
+  origin: Maine
+  v_url: http://twenty2vodka.com/
+  has_won: false
+  tastings:
+    - "2019"
+- vodka: Unique
+  origin: Lithuania
+  v_url: false
+  has_won: false
+  tastings:
+    - "2019"
+- vodka: "1857"
+  origin: New York
+  v_url: www.1857spirits.com
+  has_won: false
+  tastings:
+    - "2020"
+- vodka: Medea
+  origin: Netherlands
+  v_url: medeavodka.com
+  has_won: false
+  tastings:
+    - "2020"
+- vodka: Eldvatn
+  origin: Faroe Islands
+  v_url: dism.fo/eldvatn
+  has_won: 1
+  tastings:
+    - "2020*"
+- vodka: Pride
+  origin: Indiana
+  v_url: www.cardinalspirits.com/pride
+  has_won: false
+  tastings:
+    - "2020"
+- vodka: "Straw Boys"
+  origin: Ireland
+  v_url: connachtwhiskey.com/product/straw-boys-irish-vodka
+  has_won: 1
+  tastings:
+    - "2023*"
+- vodka: "Sash & Fitz"
+  origin: Germany
+  v_url: www.sashundfritz.de/en/
+  has_won: false
+  tastings:
+    - "2023"
+- vodka: "Tom of Finland"
+  origin: Finland
+  v_url: www.tomoffinlandvodka.com/
+  has_won: false
+  tastings:
+    - "2023"
+- vodka: "Death's Door"
+  origin: Wisconsin
+  v_url: www.dancinggoat.com/deaths-door
+  has_won: false
+  tastings:
+    - "2023"
+- vodka: "Angel Fire"
+  origin: New Mexico
+  v_url: www.angelfirevodka.com/
+  has_won: 1
+  tastings:
+    - "2024*"
+- vodka: SIF
+  origin: Iceland
+  v_url: www.facebook.com/sifvodka/
+  has_won: false
+  tastings:
+    - "2024"
+- vodka: Fujimi
+  origin: Japan
+  v_url: false
+  has_won: false
+  tastings:
+    - "2024"
+- vodka: CapRock
+  origin: Colorado
+  v_url: www.jackrabbithill.com/peak-spirits-caprock
+  has_won: false
+  tastings:
+    - "2024"
+- vodka: Meili
+  origin: Montana
+  v_url: www.meilivodka.com
+  has_won: false
+  tastings:
+    - "2025"
+- vodka: "Rolling Still"
+  origin: New Mexico
+  v_url: www.rollingstill.com/rolling-still-vodka
+  has_won: 1
+  tastings:
+    - "2025*"
+- vodka: Verità
+  origin: Italy
+  v_url: www.dallaterra.com/producer/verita
+  has_won: false
+  tastings:
+    - "2025"
+- vodka: "44º North"
+  origin: Idaho
+  v_url: 44northvodka.com
+  has_won: false
+  tastings:
+    - "2025"
+# - vodka: "XXXXX"
+  # origin: YYYYY
+  # v_url: VODKA_URL
+  # has_won: false
+  # tastings:
+  #   - "202X"
+- vodka: "Penn Square"
+  origin: Pennsylvania
+  v_url: www.thistlefinch.com/shop/penn-square-vodka
+  has_won: false
+  tastings:
+    - "2026"
+- vodka: "Vodka Hanoi"
+  origin: Vietnam
+  v_url: halico.com.vn/en/san_pham/vodka-hanoi
+  has_won: false
+  tastings:
+    - "2026"
+- vodka: "Oso Negro"
+  origin: Mexico
+  v_url: www.martinezbrands.com/oso-negro-vodka
+  has_won: 1
+  tastings:
+    - "2026*"
+- vodka: "Kari"
+  origin: Rwanda
+  v_url: www.virungamountainspirits.com/kari-vodka
+  has_won: false
+  tastings:
+    - "2026"
