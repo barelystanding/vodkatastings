@@ -1042,33 +1042,33 @@
   new_origin: true
 -
   tasting: 2027
-  rank: 5
+  rank: 0
   vodka: "Georgi"
   origin: "Maryland"
 -
   tasting: 2027
-  rank: 5
+  rank: 0
   vodka: "Cayman Blue"
   new_vodka: true
   origin: "Dominican Republic"
   new_origin: true
 -
   tasting: 2027
-  rank: 5
+  rank: 0
   vodka: "Vusa"
   new_vodka: true
   origin: "South Africa"
   new_origin: true
 -
   tasting: 2027
-  rank: 5
+  rank: 0
   vodka: "Mawünko"
   new_vodka: true
   origin: "Chile"
   new_origin: true
 -
   tasting: 2027
-  rank: 5
+  rank: 0
   vodka: "Lilac"
   new_vodka: true
   origin: "Argentina"
