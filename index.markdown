@@ -3,12 +3,9 @@ layout: index
 title: About the International Vodka Tastings
 ---
 
+*Coming soon...*
+
 {% include display_results_incl.html %}
-
-<img width="80%" src="/assets/img/labels_preview_2026.jpg">
-
-<p><small><em>Credits for "Antigone" theatre posters: (1) Reperatory Theatre of Lincoln Center, Irva Mandelbaum (1971); (2) Theatro Kipou), Thessaloniki (2014); (3) Queensland Theatre, Brisbane (2019); (4) Teatr Ludowy Krakow; (5) Unknown Greek sculptor. (See the "<a href="/the_protocol/">Protocol</a>" page to learn how these bottle labels are used in the double-blinding process.)</em></small></p>
-
 
 ## {{ page.title | escape }}
 
