@@ -1,0 +1,34 @@
+{% assign tastings = site.data.tastings | where: "tasting", site.last_tasting %}
+{% for tasting in tastings %}
+<h1 class="ivt-h1">{{ site.last_tasting }} <img src="/assets/img/glass.png"><img src="/assets/img/glass.png"><img src="/assets/img/glass.png"><img src="/assets/img/glass.png"><img src="/assets/img/glass.png"> {{ tasting.roman_num }}</h1>
+<h2 class="ivt-h2"><em>{{ tasting.theme }}</em></h2>
+<p class="ivt-grey">1st January {{ site.last_tasting }}</p>
+{% endfor %}
+
+{% assign candidates = site.data.rankings | where: "tasting", site.last_tasting %}
+
+  <table>
+  {% for candidate in candidates %}
+    <tr>
+      <td style="width: 15%">{{ candidate.rank }}</td><td><a href="/vodkas/{{ candidate.vodka  | slugify}}.html">{{ candidate.vodka }}</a>
+      {% if candidate.new_vodka %}
+      <img src="/assets/img/glass.png">
+      {% endif %}
+      {% if candidate.rank == 1 %}
+      <span class="fa fa-star checked"></span>
+      {% endif %}
+    </td>
+    <td><a href="/origins/{{ candidate.origin | slugify }}.html">{{ candidate.origin }}</a>
+    {% if candidate.new_origin %}
+    <img src="/assets/img/exclam.png">
+        {% endif %}
+    {% if candidate.rank == 1 %}
+    <span class="fa fa-star checked"></span>
+    {% endif %}
+    </td>
+    </tr>
+  {% endfor %}
+  </table>
+  
+  <div><small><em>Key:</em><br><img src="/assets/img/glass.png"> New Vodka<br><img src="/assets/img/exclam.png"> New Country or State of Origin<br><span class="fa fa-star checked"></span> Winner!</small></div>
+  <br /><br>

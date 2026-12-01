@@ -1,0 +1,35 @@
+{%- assign vodkas = site.data.vodkas | where: "vodka", page.title -%}
+{%- for vodka in vodkas -%}
+  <h1>{{ page.title }}
+    {%- if vodka.has_won -%}
+    <span class="fa fa-star checked"></span>
+    {%- endif -%}
+  </h1>
+  {%- if vodka.v_url -%}<p><a href="https://{{ vodka.v_url }}">{{ vodka.v_url }}</a></p>{%- endif -%}
+  <!-- get flag -->
+  {% assign origins = site.data.origins | where: "origin", vodka.origin %}
+  {% for origin in origins %}
+  <div><img class="flag-display" src = "/assets/flags/{{ origin.flag_name }}"></div>
+  {% endfor %}
+  <p class="ivt-grey"><a href="/origins/{{ vodka.origin | slugify }}.html">{{ vodka.origin }}</a></p>
+
+{%- endfor -%}
+{%- assign tastings = site.data.rankings | where: "vodka", page.title -%}
+
+<p class="table-title">{{ tastings | size }} Vodka Tasting(s)</p>
+  <table>
+  <tr><th style="width: 10%">Year</th><th style="width: 50%">Tasting</th><th>Rank</th></tr>
+  {%- for tasting in tastings -%}
+    <tr>
+      <td>{{ tasting.tasting }}</td>
+      {%- assign this_tastings = site.data.tastings | where: "tasting", tasting.tasting -%}
+      {%- for this_tasting in this_tastings -%}
+      <td><a href="/tastings/{{ tasting.tasting }}.html">{{ this_tasting.roman_num }}: {{ this_tasting.theme }}</a></td>
+      {%- endfor -%}
+      <td>{{ tasting.rank }}
+        {%- if tasting.rank == 1 -%}<span class="fa fa-star checked"></span>{%- endif -%}
+      </td>
+    </tr>
+  {%- endfor -%}
+  </table>
+  <p><small><em><a href="/the_vodkas/">Return to The Vodkas</a> or to <a href="/the_tastings/">The Tastings</a></em></small></p>
