@@ -1029,7 +1029,7 @@
 -
   tasting: 2026
   rank: 4
-  vodka: Penn Square"
+  vodka: "Penn Square"
   new_vodka: true
   origin: "Pennsylvania"
   new_origin: true
@@ -1039,4 +1039,37 @@
   vodka: "Kari"
   new_vodka: true
   origin: "Rwanda"
+  new_origin: true
+-
+  tasting: 2027
+  rank: 5
+  vodka: "Georgi"
+  origin: "Maryland"
+-
+  tasting: 2027
+  rank: 5
+  vodka: "Cayman Blue"
+  new_vodka: true
+  origin: "Dominican Republic"
+  new_origin: true
+-
+  tasting: 2027
+  rank: 5
+  vodka: "Vusa"
+  new_vodka: true
+  origin: "South Africa"
+  new_origin: true
+-
+  tasting: 2027
+  rank: 5
+  vodka: "Mawünko"
+  new_vodka: true
+  origin: "Chile"
+  new_origin: true
+-
+  tasting: 2027
+  rank: 5
+  vodka: "Lilac"
+  new_vodka: true
+  origin: "Argentina"
   new_origin: true
