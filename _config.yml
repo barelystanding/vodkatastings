@@ -31,7 +31,7 @@ description: >- # this means to ignore newlines until "baseurl:"
   More than 120 vodkas from over 65 states and countries of origin have been tasted to date.
 baseurl: "" # the subpath of your site, e.g. /blog
 # url: "https://vodkatasting.com" # the base hostname & protocol for your site, e.g. http://example.com
-url: "https://barelystanding.github.io/vodkatastings/"
+url: "https://barelystanding.github.io/vodkatastings"
 # twitter_username: jekyllrb
 # github_username:  jekyll
 
