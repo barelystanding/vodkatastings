@@ -503,3 +503,27 @@
     - 2026
   has_won: false
   flag_name: "Rwanda.png"
+-
+  origin: "Argentina"
+  tastings:
+    - 2027
+  has_won: false
+  flag_name: "Argentina.png"
+-
+  origin: "Chile"
+  tastings:
+    - 2027
+  has_won: false
+  flag_name: "Chile.png"
+-
+  origin: "Dominican Republic"
+  tastings:
+    - 2027
+  has_won: false
+  flag_name: "Dominica.png"
+-
+  origin: "South Africa"
+  tastings:
+    - 2027
+  has_won: false
+  flag_name: "South_Africa.png"
