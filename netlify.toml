@@ -1,0 +1,30 @@
+[build]
+  command = "jekyll build"
+  publish = "_site"
+
+[build.environment]
+  JEKYLL_ENV = "production"
+  RUBY_VERSION = "3.2.2"
+
+# Production context — runs on pushes to main
+[context.production]
+  command = "jekyll build"
+
+# Deploy preview context — runs on pull requests
+[context.deploy-preview]
+  command = "jekyll build --drafts"
+
+# Branch deploy context — runs on other branches
+[context.branch-deploy]
+  command = "jekyll build"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+	Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+	X-Frame-Options = "DENY"
+	X-Content-Type-Options = "nosniff"
