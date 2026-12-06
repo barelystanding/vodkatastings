@@ -29,8 +29,8 @@ description: >- # this means to ignore newlines until "baseurl:"
   Each year five different vodkas are in competition which is fully blinded: 
   none of the participants (nor even the hosts) knows which vodka is which. 
   More than 120 vodkas from over 65 states and countries of origin have been tasted to date.
-baseurl: "/" # the subpath of your site, e.g. /blog
-url: "https://vodkatasting.com" # the base hostname & protocol for your site, e.g. http://example.com
+baseurl: "" # the subpath of your site, e.g. /blog
+# url: "https://vodkatasting.com" # the base hostname & protocol for your site, e.g. http://example.com
 # twitter_username: jekyllrb
 # github_username:  jekyll
 
