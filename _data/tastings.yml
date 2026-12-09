@@ -1,177 +1,212 @@
 - tasting: 1991
   roman_num: I
   theme: La Première Année
+  has_labels: false
   winners:
     - Georgi
     - Stolichnaya
 - tasting: 1992
   roman_num: II
   theme: A New Home
+  has_labels: false
   winners:
     - Finlandia
     - Georgi
 - tasting: 1993
   roman_num: III
   theme: The Barely Standing Committee
+  has_labels: false
   winners:
     - Olifant
 - tasting: 1994
   roman_num: IV
   theme: A Socialist Realist Tasting
+  has_labels: false
   winners:
     - Olifant
 - tasting: 1995
   roman_num: V
   theme: 31 Flavors of Vodka
+  has_labels: false
   winners:
     - Olifant
 - tasting: 1996
   roman_num: VI
   theme: Georgi Georgi Georgi
+  has_labels: false
   winners:
     - Debaka
 - tasting: 1997
   roman_num: VII
   theme: A Pig's Salute
+  has_labels: false
   winners:
     - Zelta
 - tasting: 1998
   roman_num: VIII
   theme: A Visit from Georgi
+  has_labels: false
   winners:
     - Chopin
 - tasting: 1999
   roman_num: IX
   theme: The Flight To Quality
+  has_labels: false
   winners:
     - Kedem
 - tasting: 2000
   roman_num: X
   theme: V2K
+  has_labels: false
   winners:
     - Mor
 - tasting: 2001
   roman_num: XI
   theme: 2001 A Vodka Odyssey
+  has_labels: false
   winners:
     - Mezzaluna
 - tasting: 2002
   roman_num: XII
   theme: The Twelve Years of Vodka
+  has_labels: false
   winners:
     - Christiania
 - tasting: 2003
   roman_num: XIII
   theme: The Lucky Thirteenth
+  has_labels: false
   winners:
     - Vodka Monopolowa
 - tasting: 2004
   roman_num: XIV
   theme: 500 Years of Vodka
+  has_labels: false
   winners:
     - Peconika
 - tasting: 2005
   roman_num: XV
   theme: From Russia With Love
+  has_labels: false
   winners:
     - Effen
 - tasting: 2006
   roman_num: XVI
   theme: Sweet Sixteen
+  has_labels: false
   winners:
     - Roberto Cavalli
 - tasting: 2007
   roman_num: XVII
   theme: nip / tuck
+  has_labels: false
   winners:
     - Georgi
 - tasting: 2008
   roman_num: XVIII
   theme: Election 2008
+  has_labels: false
   winners:
     - Olifant
 - tasting: 2009
   roman_num: XIX
   theme: Vodka We Can Believe In
+  has_labels: false
   winners:
     - Zyr
 - tasting: 2010
   roman_num: XX
   theme: Twentieth
+  has_labels: false
   winners:
     - Ciroc
 - tasting: 2011
   roman_num: XXI
   theme: Finally Come of Age
+  has_labels: false
   winners:
     - Exclusiv
 - tasting: 2012
   roman_num: XXII
   theme: All the Time In the World
+  has_labels: false
   winners:
     - P3
 - tasting: 2013
   roman_num: XXIII
   theme: The Vodka Cliff
+  has_labels: false
   winners:
     - Brooklyn Republic
 - tasting: 2014
   roman_num: XXIV
   theme: Just Say NYET!
+  has_labels: false
   winners:
     - Elduris
 - tasting: 2015
   roman_num: XXV
   theme: Silver Jubilee
+  has_labels: false
   winners:
     - Absolut
 - tasting: 2016
   roman_num: XXVI
   theme: TRUMP International Vodka Tasting
+  has_labels: false
   winners:
     - Fair
 - tasting: 2017
   roman_num: XXVII
   theme: Make America Drunk Again
+  has_labels: false
   winners:
     - Georgi
 - tasting: 2018
   roman_num: XXVIII
   theme: A Vodka Named Desire
+  has_labels: false
   winners:
     - Ohanyan
 - tasting: 2019
   roman_num: XXIX
   theme: Up In Smoke
+  has_labels: false
   winners:
     - Barvok
 - tasting: 2020
   roman_num: XXX
   theme: XXX Time to Get a Little Nasty
+  has_labels: false
   winners:
     - Eldvatn
 - tasting: 2023
   roman_num: XXXI
   theme: We're Back!!!
+  has_labels: false
   winners:
     - Straw Boys
 - tasting: 2024
   roman_num: XXXII
   theme: Here We Go Again!
+  has_labels: false
   winners:
     - Angel Fire
 - tasting: 2025
   roman_num: XXXIII
   theme: Sail Away, Sail Away, Sail Away
+  has_labels: false
   winners:
     - Rolling Still
 - tasting: 2026
   roman_num: XXXIV
   theme: It's Greek To Me!
+  has_labels: false
   winners:
     - Oso Negro
 - tasting: 2027
   roman_num: XXXV
   theme: Surf's Up!
+  has_labels: false
   winners:
     - TBD
