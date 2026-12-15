@@ -5,7 +5,7 @@ title: About the International Vodka Tastings
 
 *Coming soon...*
 
-{% include display_results_incl.html %}
+{% include teaser_results_incl.html %}
 
 ## Blind Tasting Labels From 2026: "It's All Greek to Me!"
 
